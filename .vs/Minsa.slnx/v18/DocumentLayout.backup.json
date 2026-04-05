@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elemn\\source\\repos\\Minsa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\views\\shared\\_layoutlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\views\\shared\\_layoutlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|c:\\users\\elemn\\source\\repos\\minsa\\minsa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D8EB0370-867C-F70B-3D26-DFD5FBBF1270}|Minsa\\Minsa.csproj|solutionrelative:minsa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Minsa\\Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "Minsa\\Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T19:49:30.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Minsa\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Minsa\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T18:01:50.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Minsa\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Minsa\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T18:29:28.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Program.cs",
+              "RelativeDocumentMoniker": "Minsa\\Program.cs",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Program.cs",
+              "RelativeToolTip": "Minsa\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T17:44:54.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Minsa\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Minsa\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T18:41:31.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Minsa\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Minsa\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T19:10:00.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "Minsa\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "Minsa\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T18:06:38.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Minsa\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Models\\Usuario.cs",
+              "RelativeToolTip": "Minsa\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T17:52:26.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_LayoutLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Views\\Shared\\_LayoutLogin.cshtml",
+              "RelativeDocumentMoniker": "Minsa\\Views\\Shared\\_LayoutLogin.cshtml",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\Views\\Shared\\_LayoutLogin.cshtml",
+              "RelativeToolTip": "Minsa\\Views\\Shared\\_LayoutLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T19:41:37.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\appsettings.json",
+              "RelativeDocumentMoniker": "Minsa\\appsettings.json",
+              "ToolTip": "C:\\Users\\elemn\\source\\repos\\Minsa\\Minsa\\appsettings.json",
+              "RelativeToolTip": "Minsa\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T17:38:58.151Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
